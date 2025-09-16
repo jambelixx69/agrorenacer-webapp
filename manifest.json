@@ -1,0 +1,32 @@
+{
+    "name": "Agrorenacer - Plataforma Agrícola Digital",
+    "short_name": "Agrorenacer",
+    "description": "Plataforma digital integral para el desarrollo agrícola sostenible en Colombia",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#2E7D32",
+    "theme_color": "#2E7D32",
+    "orientation": "portrait-primary",
+    "categories": ["productivity", "business", "agriculture"],
+    "lang": "es",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%232E7D32' width='192' height='192' rx='32'/><text x='96' y='120' text-anchor='middle' font-size='120' fill='white'>🌱</text></svg>",
+            "sizes": "192x192",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%232E7D32' width='512' height='512' rx='64'/><text x='256' y='320' text-anchor='middle' font-size='320' fill='white'>🌱</text></svg>",
+            "sizes": "512x512",
+            "type": "image/svg+xml"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1080 1920'><rect fill='%23E8F5E8' width='1080' height='1920'/><text x='540' y='960' text-anchor='middle' font-size='48' fill='%232E7D32'>Agrorenacer App Screenshot</text></svg>",
+            "sizes": "1080x1920",
+            "type": "image/svg+xml",
+            "form_factor": "narrow"
+        }
+    ]
+}
